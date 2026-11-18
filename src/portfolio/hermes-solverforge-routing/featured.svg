@@ -1,0 +1,18 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#000"/>
+  <g transform="translate(960 400)" stroke="#50fc00" fill="none">
+    <path d="M-300 120C-250 40-200 140-130 60S-40-120 40-90 120 60 190 20 260-140 300-150" stroke-width="2" opacity=".35" stroke-dasharray="6 9" stroke-linecap="round"/>
+    <path d="M-280 130L-140 50L-40-110L110-60L200 40L290-140" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M290-140C200-200-120-210-280 130" stroke-width="3" opacity=".6" stroke-dasharray="14 10" stroke-linecap="round"/>
+    <rect x="-302" y="108" width="44" height="44" rx="6" fill="#50fc00" stroke="none"/>
+    <circle cx="-140" cy="50" r="22" stroke-width="4" fill="#000"/>
+    <circle cx="-40" cy="-110" r="22" stroke-width="4" fill="#000"/>
+    <circle cx="110" cy="-60" r="22" stroke-width="4" fill="#000"/>
+    <circle cx="200" cy="40" r="22" stroke-width="4" fill="#000"/>
+    <circle cx="290" cy="-140" r="22" stroke-width="4" fill="#000"/>
+    <g fill="#50fc00" stroke="none" font-family="system-ui, sans-serif" font-size="24" font-weight="600" text-anchor="middle">
+      <text x="-140" y="58">1</text><text x="-40" y="-102">2</text><text x="110" y="-52">3</text><text x="200" y="48">4</text><text x="290" y="-132">5</text>
+    </g>
+  </g>
+  <text x="960" y="790" text-anchor="middle" font-family="system-ui, sans-serif" font-size="110" font-weight="300"><tspan fill="#fff">SolverForge</tspan><tspan fill="#50fc00" dx="28">Routing</tspan></text>
+</svg>

@@ -34,6 +34,8 @@ class SiteContractTest < Minitest::Test
       /portfolio/computer-use-sway/
       /portfolio/elphame/
       /portfolio/franking/
+      /portfolio/hermes-solverforge-planner/
+      /portfolio/hermes-solverforge-routing/
       /portfolio/lumen/
       /portfolio/meridian/
       /portfolio/planner123/
