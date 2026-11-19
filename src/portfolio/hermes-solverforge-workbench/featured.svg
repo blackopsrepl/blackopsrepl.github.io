@@ -1,0 +1,20 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#000"/>
+  <g transform="translate(960 400)" stroke="#50fc00" fill="none">
+    <path d="M-300 -150V150H300" stroke-width="2" opacity=".35" stroke-linecap="round"/>
+    <path d="M-300 -90H300M-300 -10H300M-300 70H300" stroke-width="2" opacity=".2" stroke-dasharray="6 9"/>
+    <rect x="-260" y="-130" width="170" height="40" rx="6" stroke-width="4"/>
+    <rect x="-60" y="-130" width="110" height="40" rx="6" fill="#50fc00" stroke="none"/>
+    <rect x="-200" y="-50" width="140" height="40" rx="6" fill="#50fc00" stroke="none"/>
+    <rect x="-30" y="-50" width="200" height="40" rx="6" stroke-width="4"/>
+    <rect x="-280" y="30" width="120" height="40" rx="6" stroke-width="4"/>
+    <rect x="-130" y="30" width="90" height="40" rx="6" stroke-width="4"/>
+    <rect x="-10" y="30" width="150" height="40" rx="6" fill="#50fc00" stroke="none"/>
+    <path d="M200 110L240 40L270 75L300 -120" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="200" cy="110" r="14" stroke-width="4" fill="#000"/>
+    <circle cx="240" cy="40" r="14" stroke-width="4" fill="#000"/>
+    <circle cx="270" cy="75" r="14" stroke-width="4" fill="#000"/>
+    <circle cx="300" cy="-120" r="14" stroke-width="4" fill="#000"/>
+  </g>
+  <text x="960" y="790" text-anchor="middle" font-family="system-ui, sans-serif" font-size="110" font-weight="300"><tspan fill="#fff">SolverForge</tspan><tspan fill="#50fc00" dx="28">Workbench</tspan></text>
+</svg>
