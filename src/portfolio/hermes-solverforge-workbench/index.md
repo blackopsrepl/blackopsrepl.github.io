@@ -2,13 +2,13 @@
 title: "SolverForge Workbench"
 date: 2026-11-18
 draft: false
-description: "A Hermes Agent plugin with four planning models and every rule explained: rosters, field service routes, deliveries and factory schedules on your own machine"
+description: "A planning platform inside Hermes Agent: stock models for rosters, schedules and routes, models Hermes builds, and one workflow to solve, explain, replan and compare"
 tags: ["Python", "Rust", "AI Agents", "Optimization", "SolverForge"]
 ---
 
-<div class="lead"><p>Real planning models inside Hermes Agent. Load a dataset, tune the rules, solve, and read why the plan came out the way it did, in the chat or on the plugin's own page in Hermes Desktop.</p></div>
+<div class="lead"><p>A planning platform inside Hermes Agent. Pick a model, load a dataset, tune the rules, solve, and read why the plan came out the way it did, in the chat or on the plugin's own page in Hermes Desktop.</p></div>
 
-Shift rosters, service routes and factory schedules are planning problems, and each one has dozens of rules that pull against each other. SolverForge Workbench gives Hermes four SolverForge models with every one of their constraints: employee scheduling (127), field service routing (64), pick-up and delivery routing (36) and task scheduling (17). When none of them fits the work, Hermes builds a new model with solverforge-cli, and it gets the same tools and pages. Everything runs on your machine.
+Shift rosters, factory schedules and delivery or service routes are all planning problems, each with dozens of rules that pull against each other. SolverForge Workbench gives Hermes one workflow for all of them, on your own machine. It ships four SolverForge models with every one of their constraints: employee scheduling (127), task scheduling (17), pick-up and delivery routing (36) and field service routing (64). When none of them fits the work, Hermes builds a new model with solverforge-cli, and it joins the platform with the same tools and pages.
 
 <div class="keyword-list"><span class="keyword-pill"><img class="inline-icon" src="/icons/code.svg" alt="" width="16" height="16">SolverForge engine</span>
 <span class="keyword-pill"><img class="inline-icon" src="/icons/list.svg" alt="" width="16" height="16">244 constraints</span>
@@ -16,11 +16,11 @@ Shift rosters, service routes and factory schedules are planning problems, and e
 <span class="keyword-pill"><img class="inline-icon" src="/icons/location-dot.svg" alt="" width="16" height="16">OpenStreetMap roads</span>
 <span class="keyword-pill"><img class="inline-icon" src="/icons/download.svg" alt="" width="16" height="16">Checksum-pinned engine</span></div>
 
-## See it plan two days of field service
+## A tour of the platform
 
-<video controls preload="metadata" playsinline poster="cover.png" aria-label="Two days of building services in Turin, 30 technicians and 223 visits: solved, explained, replanned after a sick call with 180 visits kept, and compared across two profiles; then a nurse's shift moved from the chat and a model Hermes built itself."><source src="demo.mp4" type="video/mp4" /></video>
+<video controls preload="metadata" playsinline poster="cover.png" aria-label="A tour of SolverForge Workbench: the models page, a full workflow on the Turin field service demo, a hospital roster changed from the chat, and a model Hermes built itself."><source src="demo.mp4" type="video/mp4" /></video>
 
-Two days of building services in Turin: 30 technicians and 223 visits. After a minute every hard rule holds. A technician calls in sick, and the replan keeps 180 visits where they were and moves 59. A profile that weighs travel time higher saves four hours of driving but leaves more visits open, so the standard profile still ranks first. Then a ward manager moves a nurse's shift from the chat, and a model Hermes built itself opens in the same workbench.
+The tour opens on the models page, then runs the whole workflow on one of the demos: two days of building services in Turin, 30 technicians and 223 visits. After a minute every hard rule holds. A technician calls in sick, and the replan keeps 180 visits where they were and moves 59. A profile that weighs travel time higher saves four hours of driving but leaves more visits open, so the standard profile still ranks first. Then a ward manager moves a nurse's shift from the chat, and a model Hermes built itself opens in the same workbench.
 
 ## From data to a plan you can explain
 
@@ -61,10 +61,12 @@ Two days of building services in Turin: 30 technicians and 223 visits. After a m
 
 ## Screenshots
 
-<div class="gallery"><img src="run.png" loading="lazy" decoding="async" alt="A field service run in Hermes Desktop: the verdict, the score over time, and measures such as 237 visits planned and 36.1 h of travel" />
-<img src="routes.png" loading="lazy" decoding="async" alt="The Turin routes on a map along the roads, beside a searchable list of each technician's day" />
-<img src="fill.png" loading="lazy" decoding="async" alt="Places for an unplanned lift maintenance visit, each with the score change per level and the rules it moves" />
-<img src="experiment.png" loading="lazy" decoding="async" alt="An experiment ranking the Standard and Short drives profiles on the same dataset, with their measures side by side" /></div>
+<div class="gallery"><img src="models.png" loading="lazy" decoding="async" alt="The models page: the four stock models and Crew Tasks, a model Hermes built, each with its rule counts and latest plan" />
+<img src="roster.png" loading="lazy" decoding="async" alt="Employee scheduling: a hospital month's roster, one row per employee, beside the constraints with what each costs" />
+<img src="factory.png" loading="lazy" decoding="async" alt="Task scheduling: a factory week, one lane per resource, beside the constraints with what each costs" />
+<img src="routes.png" loading="lazy" decoding="async" alt="Field service routing: the Turin routes on a map along the roads, beside each technician's day" />
+<img src="experiment.png" loading="lazy" decoding="async" alt="An experiment ranking the Standard and Short drives profiles on the same dataset, with their measures side by side" />
+<img src="custom.png" loading="lazy" decoding="async" alt="A run of Crew Tasks, a model Hermes built with solverforge-cli: every hard rule kept and the assignments by worker" /></div>
 
 ## Links
 
