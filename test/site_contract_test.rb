@@ -37,6 +37,7 @@ class SiteContractTest < Minitest::Test
       /portfolio/hermes-solverforge-planner/
       /portfolio/hermes-solverforge-routing/
       /portfolio/hermes-solverforge-workbench/
+      /portfolio/last-look/
       /portfolio/lumen/
       /portfolio/meridian/
       /portfolio/planner123/

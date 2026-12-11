@@ -1,0 +1,13 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#000"/>
+  <g transform="translate(960 390)" fill="none" stroke="#50fc00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-255-140H-45 M45-140H255V140H-255V-140 M-255-48H255 M-255 48H255 M-85-140V-48 M85-140V-48 M-85 48V140 M85 48V140" opacity=".45"/>
+    <circle cx="-140" cy="0" r="24"/>
+    <circle cx="-140" cy="0" r="14" stroke-width="2"/>
+    <path d="M-95 0H63" stroke-dasharray="5 13" opacity=".65"/>
+    <path d="M105-1l19-24h42l19 24-40 36z M105-1h80 M124-25l21 60 21-60"/>
+    <path d="M0-140v-45m0 45a45 45 0 0 0 45-45" stroke-width="3" opacity=".75"/>
+  </g>
+  <text x="946" y="780" text-anchor="end" font-family="system-ui, sans-serif" font-size="86" fill="#fff">Last</text>
+  <text x="974" y="780" font-family="system-ui, sans-serif" font-size="86" fill="#50fc00">Look</text>
+</svg>
