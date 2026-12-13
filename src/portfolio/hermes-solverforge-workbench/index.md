@@ -2,11 +2,13 @@
 title: "SolverForge Workbench"
 date: 2026-11-18
 draft: false
-description: "A planning platform inside Hermes Agent: stock models for rosters, schedules and routes, models Hermes builds, and one workflow to solve, explain, replan and compare"
+description: "Deprecated, superseded by SolverForge Studio. A planning platform inside Hermes Agent: stock models for rosters, schedules and routes, models Hermes builds, and one workflow to solve, explain, replan and compare"
 tags: ["Python", "Rust", "AI Agents", "Optimization", "SolverForge"]
 ---
 
 <div class="lead"><p>A planning platform inside Hermes Agent. Pick a model, load a dataset, tune the rules, solve, and read why the plan came out the way it did, in the chat or on the plugin's own page in Hermes Desktop.</p></div>
+
+> **Deprecated.** SolverForge Workbench is superseded by SolverForge Studio, a desktop app for planning problems that carries its four models forward. The plugin's repository is archived read-only and no longer maintained.
 
 Shift rosters, factory schedules and delivery or service routes are all planning problems, each with dozens of rules that pull against each other. SolverForge Workbench gives Hermes one workflow for all of them, on your own machine. It ships four SolverForge models with every one of their constraints: employee scheduling (127), task scheduling (17), pick-up and delivery routing (36) and field service routing (64). When none of them fits the work, Hermes builds a new model with solverforge-cli, and it joins the platform with the same tools and pages.
 
